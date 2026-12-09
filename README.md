@@ -1,1 +1,1 @@
-Odoo backend theme
+Odoo 18 backend theme
